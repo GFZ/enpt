@@ -2,7 +2,7 @@
 History
 =======
 
-1.5.1 (unreleased)
+1.5.1 (2026-12-16)
 ------------------
 
 * !164: Integrated some Pixi-related improvements. Provided ray-core>=2.59 compatibility.
