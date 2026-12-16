@@ -235,6 +235,9 @@ lychee = "*"
 python-build = "*"
 twine = "*"
 
+#[tool.pixi.constraints]
+#polymer = "<5"
+
 
 # =================
 # EnMAP-Box

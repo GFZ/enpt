@@ -65,8 +65,8 @@ Status
 .. |badge8| image:: https://img.shields.io/pypi/dm/enpt.svg
     :target: https://pypi.python.org/pypi/enpt
 
-.. |badge9| image:: https://zenodo.org/badge/253474970.svg
-   :target: https://zenodo.org/badge/latestdoi/253474970
+.. |badge9| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.3742344.svg
+   :target: https://doi.org/10.5281/zenodo.3742344
 
 See also the latest coverage_ report and the pytest_ HTML report.
 
