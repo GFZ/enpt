@@ -7,6 +7,7 @@ History
 
 * !164: Integrated some Pixi-related improvements. Provided ray-core>=2.59 compatibility.
 * !166: Pinned Polymer to <5 as ACwater does not yet support the v5 API.
+* !167: Fixed broken Zenodo badge and dead link.
 
 
 1.5.0 (2026-10-02)
