@@ -31,3 +31,6 @@ dependencies:
   - sicor>=0.19.1
   - tqdm
   - utm
+
+  # constraints
+  - polymer<5

@@ -34,6 +34,9 @@ dependencies:
   - tqdm
   - utm
 
+  # constraints
+  - polymer<5
+
   # test/doc/lint requirements
   - flake8
   - pycodestyle
